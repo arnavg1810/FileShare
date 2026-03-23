@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_light">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Files"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Status Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/surface_white"
+        android:padding="20dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/selected_files_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No files selected"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textColor="@color/text_secondary" />
+
+    </LinearLayout>
+
+    <!-- Select Files Button -->
+    <Button
+        android:id="@+id/pick_files_btn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Select Files"
+        android:textAllCaps="false"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/button_primary"
+        android:textColor="#ffffff"
+        android:textSize="16sp" />
+
+    <!-- Files List Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Selected Files"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="@color/surface_white"
+        android:layout_marginBottom="20dp">
+
+        <ListView
+            android:id="@+id/files_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@color/divider"
+            android:dividerHeight="1dp" />
+
+    </LinearLayout>
+
+    <!-- Transfer Button -->
+    <Button
+        android:id="@+id/start_transfer_btn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Start Transfer"
+        android:textAllCaps="false"
+        android:background="@drawable/button_primary"
+        android:textColor="#ffffff"
+        android:textSize="16sp" />
+
+</LinearLayout>
